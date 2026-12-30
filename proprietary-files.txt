@@ -267,13 +267,15 @@ vendor/lib64/libhvx_proxy_stub.so
 vendor/firmware/a612_rgmu.bin
 vendor/firmware/a618_gmu.bin
 vendor/firmware/a630_gmu.bin
-vendor/firmware/a630_sqe.fw
 vendor/firmware/a640_gmu.bin
 vendor/firmware/a640_zap.b00
 vendor/firmware/a640_zap.b01
 vendor/firmware/a640_zap.b02
 vendor/firmware/a640_zap.elf
 vendor/firmware/a640_zap.mdt
+
+# Graphics (Adreno firmware) - from linux-firmware 75f16899bd8e2137635091b766122e984c6e0a65
+vendor/firmware/a630_sqe.fw|4836f38e485ab4cd7db1a2c8f10f101a85f2de5c
 
 # IPA firmware
 vendor/etc/init/ipa_fws.rc
