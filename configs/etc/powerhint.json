@@ -2,7 +2,7 @@
   "Nodes": [
     {
       "Name": "CPULittleClusterMaxFreq",
-      "Paths": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq"],
       "Values": [
         "9999999",
         "1113600",
@@ -17,7 +17,7 @@
     },
     {
       "Name": "CPULittleClusterMinFreq",
-      "Paths": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq"],
       "Values": [
         "9999999",
         "576000",
@@ -28,7 +28,7 @@
     },
     {
       "Name": "CPUBigClusterMaxFreq",
-      "Paths": "/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq"],
       "Values": [
         "9999999",
         "2016000",
@@ -44,7 +44,7 @@
     },
     {
       "Name": "CPUBigClusterMinFreq",
-      "Paths": "/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq"],
       "Values": [
         "9999999",
         "1497600",
@@ -58,7 +58,7 @@
     },
     {
       "Name": "CPUBigPlusClusterMaxFreq",
-      "Paths": "/sys/devices/system/cpu/cpu7/cpufreq/scaling_max_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu7/cpufreq/scaling_max_freq"],
       "Values": [
         "9999999",
         "1401600",
@@ -74,7 +74,7 @@
     },
     {
       "Name": "CPUBigPlusClusterMinFreq",
-      "Paths": "/sys/devices/system/cpu/cpu7/cpufreq/scaling_min_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu7/cpufreq/scaling_min_freq"],
       "Values": [
         "9999999",
         "1497600",
@@ -88,7 +88,7 @@
     },
     {
       "Name": "GPUMaxFreq",
-      "Paths": "/sys/class/kgsl/kgsl-3d0/devfreq/max_freq",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/devfreq/max_freq"],
       "Values": [
         "770000000",
         "675000000",
@@ -101,7 +101,7 @@
     },
     {
       "Name": "GPUMinFreq",
-      "Paths": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/devfreq/min_freq"],
       "Values": [
         "427000000",
         "345000000",
@@ -112,7 +112,7 @@
     },
     {
       "Name": "GPUBusMinFreq",
-      "Paths": "/sys/class/devfreq/soc:qcom,gpubw/min_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,gpubw/min_freq"],
       "Values": [
         "6881",
         "5931",
@@ -123,7 +123,7 @@
     },
     {
       "Name": "GPUForceRailOn",
-      "Paths": "/sys/class/kgsl/kgsl-3d0/force_rail_on",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/force_rail_on"],
       "Values": [
         "1",
         "0"
@@ -132,7 +132,7 @@
     },
     {
       "Name": "GPUForceClkOn",
-      "Paths": "/sys/class/kgsl/kgsl-3d0/force_clk_on",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/force_clk_on"],
       "Values": [
         "1",
         "0"
@@ -141,7 +141,7 @@
     },
     {
       "Name": "GPUIdleTimer",
-      "Paths": "/sys/class/kgsl/kgsl-3d0/idle_timer",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/idle_timer"],
       "Values": [
         "10000",
         "80"
@@ -150,7 +150,7 @@
     },
     {
       "Name": "CameraHalCpuset",
-      "Paths": "/dev/cpuset/camera-daemon/cpus",
+      "Paths": ["/dev/cpuset/camera-daemon/cpus"],
       "Values": [
         "0-5",
         "0-7"
@@ -159,7 +159,7 @@
     },
     {
       "Name": "PMQoSCpuDmaLatency",
-      "Paths": "/dev/cpu_dma_latency",
+      "Paths": ["/dev/cpu_dma_latency"],
       "Values": [
         "2c",
         "66"
@@ -168,7 +168,7 @@
     },
     {
       "Name": "PowerHALMainState",
-      "Paths": "vendor.powerhal.state",
+      "Paths": ["vendor.powerhal.state"],
       "Values": [
         "SUSTAINED_PERFORMANCE",
         ""
@@ -177,7 +177,7 @@
     },
     {
       "Name": "PowerHALAudioState",
-      "Paths": "vendor.powerhal.audio",
+      "Paths": ["vendor.powerhal.audio"],
       "Values": [
         "AUDIO_STREAMING_LOW_LATENCY",
         ""
@@ -186,7 +186,7 @@
     },
     {
       "Name": "PowerHALRenderingState",
-      "Paths": "vendor.powerhal.rendering",
+      "Paths": ["vendor.powerhal.rendering"],
       "Values": [
         "EXPENSIVE_RENDERING",
         ""
@@ -195,7 +195,7 @@
     },
     {
       "Name": "SchedBoost",
-      "Paths": "/proc/sys/kernel/sched_boost",
+      "Paths": ["/proc/sys/kernel/sched_boost"],
       "Values": [
         "1",
         "0"
@@ -204,7 +204,7 @@
     },
     {
       "Name": "CpuLlccDdrBwMin",
-      "Paths": "/sys/class/devfreq/soc:qcom,cpu-llcc-ddr-bw/min_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,cpu-llcc-ddr-bw/min_freq"],
       "Values": [
         "0",
         "762",
@@ -219,11 +219,12 @@
         "6881",
         "7980"
       ],
+      "DefaultIndex": 0,
       "ResetOnInit": true
     },
     {
       "Name": "CpuCpuLlccBwMin",
-      "Paths": "/sys/class/devfreq/soc:qcom,cpu-cpu-llcc-bw/min_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,cpu-cpu-llcc-bw/min_freq"],
       "Values": [
         "0",
         "2288",
@@ -234,6 +235,7 @@
         "14236",
         "15258"
       ],
+      "DefaultIndex": 0,
       "ResetOnInit": true
     }
   ],
