@@ -375,7 +375,7 @@
     <ctl name="QUAT_MI2S_TX Channels" value="Two" />
     <ctl name="QUAT_MI2S_RX Format" value="S24_LE" />
     <ctl name="QUAT_MI2S_RX SampleRate" value="KHZ_48" />
-    <ctl name="QUATERNARY_MI2S_RX_VI_FB_MUX" value="ZERO" />
+    <ctl name="QUAT_MI2S_RX_VI_FB_MUX" value="ZERO" />
     <ctl name="QUAT_MI2S_TX Channels" value="Two" />
     <ctl name="QUAT_MI2S_TX Format" value="S24_LE" />
     <ctl name="QUAT_MI2S_RX SampleRate" value="KHZ_48" />
@@ -746,13 +746,13 @@
     </path>
 
     <path name="voicemmode1-call receiver">
-        <ctl name="VOC_EXT_EC MUX" value="QUAT_MI2S_TX" />
+        <ctl name="VOC_EXT_EC MUX" value="QUAT_MI2S_RX" />
         <ctl name="QUAT_MI2S_RX_Voice Mixer VoiceMMode1" value="1" />
         <ctl name="VoiceMMode1_Tx Mixer SLIM_0_TX_MMode1" value="1" />
     </path>
 
     <path name="voicemmode2-call receiver">
-        <ctl name="VOC_EXT_EC MUX" value="QUAT_MI2S_TX" />
+        <ctl name="VOC_EXT_EC MUX" value="QUAT_MI2S_RX" />
         <ctl name="QUAT_MI2S_RX_Voice Mixer VoiceMMode2" value="1" />
         <ctl name="VoiceMMode2_Tx Mixer SLIM_0_TX_MMode2" value="1" />
     </path>
@@ -2555,7 +2555,7 @@
     </path>
 
     <path name="spkr-vi-record">
-        <ctl name="QUATERNARY_MI2S_RX_VI_FB_MUX" value="QUAT_MI2S_TX" />
+        <ctl name="QUAT_MI2S_RX_VI_FB_MUX" value="QUAT_MI2S_TX" />
     </path>
 
     <!-- These are actual sound device specific mixer settings -->
