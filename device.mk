@@ -15,6 +15,7 @@ PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed-profile
 TARGET_HAS_FM := true
 TARGET_HAS_UDFPS := true
 TARGET_IS_LEGACY := true
+TARGET_PROVIDES_FINGERPRINT_HAL := true
 
 # Inherit from sm8150-common
 $(call inherit-product, device/xiaomi/sm8150-common/msmnile.mk)
@@ -66,6 +67,12 @@ $(call inherit-product, vendor/xiaomi/dolby/config.mk)
 
 PRODUCT_PACKAGES += \
     DSPVolumeSynchronizer
+
+# Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.raphael \
+    libarm_proxy_skel \
+    libhvx_proxy_stub
 
 # Init
 $(call soong_config_set,xiaomi_msmnile,variant_lib,//$(LOCAL_PATH):libvariant_xiaomi_raphael)

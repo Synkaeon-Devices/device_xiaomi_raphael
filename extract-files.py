@@ -70,12 +70,6 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('remote_handle_close')
         .clear_symbol_version('remote_handle_invoke')
         .clear_symbol_version('remote_handle_open'),
-    'vendor/lib64/libhvx_proxy_stub.so': blob_fixup()
-        .clear_symbol_version('remote_handle64_close')
-        .clear_symbol_version('remote_handle64_invoke')
-        .clear_symbol_version('remote_handle64_open')
-        .clear_symbol_version('remote_register_dma_handle')
-        .clear_symbol_version('remote_register_dma_handle_attr'),
     'vendor/lib64/libmpbase.so': blob_fixup()
         .call(mpbase_use_padding_shim)
         .add_needed('libmpbase_shim.so'),
