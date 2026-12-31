@@ -45,7 +45,6 @@ vendor/lib/rfsa/adsp/misound_res.bin
 vendor/firmware/tfa98xx.cnt
 
 # Audio hardware
-vendor/lib/hw/vendor.qti.hardware.audiohalext@1.0-impl.so
 vendor/lib/vndk/libxlog.so
 vendor/lib/libadm.so
 vendor/lib/libaudio_log_utils.so
@@ -56,7 +55,6 @@ vendor/lib/libdrc.so
 vendor/lib/libhdmipassthru.so
 vendor/lib/libssrec.so
 vendor/lib/libsurround_3mic_proc.so
-vendor/lib/vendor.qti.hardware.audiohalext@1.0.so
 
 # Camera
 vendor/bin/remosaic_daemon
